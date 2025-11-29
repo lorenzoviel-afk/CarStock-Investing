@@ -1,0 +1,7 @@
+{
+  "name": "CarStock Investing",
+  "description": "A real-time trading platform for consumer and racing vehicles, featuring AI-driven market analysis and financial tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
